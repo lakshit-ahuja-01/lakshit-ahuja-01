@@ -55,13 +55,9 @@
 
 ---
 
-### 📈 Contribution Pulse & Streak
+### 🔥 Contribution Streak
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=lakshit-ahuja-01&theme=tokyonight&hide_border=true&background=0d1117&ring=22d3ee&fire=22d3ee&currStreakLabel=22d3ee" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshit-ahuja-01&bg_color=0d1117&color=22d3ee&line=0e7490&point=f8fafc&area=true&hide_border=true" alt="Activity Graph" />
 </p>
 
 ---
